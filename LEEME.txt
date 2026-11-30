@@ -1,0 +1,9 @@
+SPORTVERSE - The World of Sports
+
+Abre index.html en cualquier navegador. Funciona sin servidor ni instalacion.
+Tambien puedes subir esta carpeta a GitHub Pages (index.html en la raiz).
+
+- Los articulos creados en "Redaccion" se guardan solo en el navegador (localStorage).
+- La interfaz usa Google Fonts; sin conexion usa fuentes del sistema.
+- No incluye noticias ni resultados reales: la recopilacion automatica, la IA y las APIs
+  deportivas son la siguiente fase (GitHub Actions).
